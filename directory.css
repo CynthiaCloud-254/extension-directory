@@ -1,0 +1,224 @@
+/* Official Kisii County Government Color Scheme Dashboard */
+:root {
+    --primary: #0d3e5c;       /* Official Tarawera Dark Navy */
+    --primary-light: #104d72; /* Official Chathams Blue */
+    --accent: #15803d;        /* Flag Green (Rich Agricultural Potential) */
+    --accent-light: #dcfce7;  /* Soft Green tint for row selections */
+    --bg-main: #f4f7f9;       /* Light tint background */
+    --bg-card: #ffffff;       /* Pure Crisp White */
+    --text-dark: #0f172a;     /* Deep Slate Text */
+    --text-muted: #64748b;    /* Clean Muted Gray */
+    --border: #cbd5e1;        /* Defined Gray Borders */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    padding: 40px 20px;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Polished Header Layout matching county portals */
+header {
+    margin-bottom: 35px;
+    border-bottom: 3px solid var(--primary-light);
+    padding-bottom: 20px;
+}
+
+header h1 {
+    color: var(--primary);
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    margin-top: 4px;
+}
+
+/* Floating Control Card */
+.controls-wrapper {
+    background: var(--bg-card);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    border: 1px solid var(--border);
+}
+
+/* Search Bar with county focus style */
+.search-box {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background-color: #f8fafc;
+    transition: all 0.25s ease-in-out;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.search-box:focus {
+    border-color: var(--primary-light);
+    background-color: var(--bg-card);
+    box-shadow: 0 0 0 4px rgba(16, 77, 114, 0.15);
+}
+
+/* Custom Horizontal Pill Badges */
+.badge-container {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background-color: #e2e8f0;
+    color: var(--primary-light);
+    padding: 8px 18px;
+    border-radius: 6px; /* Blockier, more institutional look */
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.badge:hover {
+    background-color: #cbd5e1;
+    color: var(--primary);
+}
+
+.badge.active {
+    background-color: var(--primary);
+    color: white;
+    box-shadow: 0 4px 6px -1px rgba(13, 62, 92, 0.2);
+}
+
+/* Stable Office Cards with left brand indicator */
+.office-card {
+    background: var(--bg-card);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    margin-bottom: 30px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--primary);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.office-header {
+    background-color: #f8fafc;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.office-header h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Formal Clean Data Tables */
+.directory-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.directory-table th {
+    background-color: #ffffff;
+    color: var(--text-muted);
+    font-weight: 700;
+    border-bottom: 2px solid var(--border);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    padding: 14px 24px;
+}
+
+.directory-table td {
+    padding: 16px 24px;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.directory-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Dynamic row selection background highlighting */
+.directory-table tr:hover td {
+    background-color: #f0f7f4; /* Subtle green background hint on hover */
+}
+
+/* 5-Digit Extensions high priority coloring */
+.ext-digits {
+    font-weight: 700;
+    color: var(--accent); /* Clean Flag Green */
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    text-align: right;
+}
+
+.directory-table th:last-child {
+    text-align: right;
+}
+
+.empty-name {
+    color: #94a3b8;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* Clean Empty State Configuration */
+#no-results {
+    text-align: center;
+    padding: 50px;
+    background: var(--bg-card);
+    border-radius: 8px;
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    font-size: 1.1rem;
+    display: none;
+}
+/* Defend header visibility against global styling parameters */
+.office-card .office-header {
+    background-color: #0d3e5c !important;
+    padding: 18px 20px !important;
+    display: block !important;
+    clear: both !important;
+}
+
+/* Force text engine parameters to render white inside the card header */
+.office-card .office-header h2 {
+    color: #ffffff !important;
+    display: block !important;
+    visibility: visible !important;
+    margin: 0 !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+}

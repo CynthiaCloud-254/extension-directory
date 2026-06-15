@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>County Government VoIP Extension Directory</title>
+    <link rel="stylesheet" href="directory.css">
+</head>
+<body>
+
+    <div class="directory-container">
+        <header class="main-header" style="background-color: #0d3e5c; padding: 20px; color: #ffffff; text-align: center; border-bottom: 5px solid #15803d; border-radius: 8px 8px 0 0;">
+            <h1 style="margin: 0; font-size: 24px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">VoIP Extension Directory</h1>
+            <h2 style="margin: 5px 0 0 0; color: #cbd5e1; font-size: 14px;">Internal Communication Routing Panel</h1>
+        </header>
+
+        <div class="controls-wrapper" style="padding: 20px; background-color: #f8fafc; border: 1px solid #e2e8f0; border-top: none; border-bottom: none;">
+            
+            <input type="text" id="searchBar" class="search-box" placeholder="Type to search by name, role, or extension..." style="width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; margin-bottom: 16px; box-sizing: border-box;">
+            
+            <div class="badge-container" id="departmentBadgeContainer" style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px;">
+                <button class="badge active" data-dept="ALL">All Departments</button>
+                <button class="badge" data-dept="EXECUTIVE">Executive</button>
+                <button class="badge" data-dept="TREASURY">Treasury</button>
+            </div>
+
+            <div class="office-dropdown-wrapper" style="display: flex; align-items: center; background-color: #ffffff; padding: 10px 16px; border-radius: 6px; border: 1px solid #e2e8f0;">
+                <label for="officeSelector" style="font-weight: 600; font-size: 14px; margin-right: 12px; color: #0d3e5c; min-width: 110px;">Filter by Office:</label>
+                <select id="officeSelector" style="padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 14px; color: #334155; background-color: #ffffff; flex-grow: 1; cursor: pointer;">
+                    <option value="ALL">-- All Offices --</option>
+                </select>
+            </div>
+        </div>
+
+        <main class="content-layout" style="display: flex; gap: 24px; padding: 20px;">
+            
+            <section id="directoryList" style="flex: 2; min-width: 0;"></section>
+
+            <aside class="sidebar-logs" style="flex: 1; min-width: 280px; max-width: 380px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; height: fit-content; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+                <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; margin-bottom: 12px;">
+                    <h3 style="margin: 0; font-size: 16px; color: #0d3e5c; font-weight: 700; text-transform: uppercase;">Outbound Activity</h3>
+                    <button onclick="clearCallHistory()" style="background: none; border: none; color: #dc2626; cursor: pointer; font-size: 12px; font-weight: 600; padding: 4px;">Clear Logs</button>
+                </div>
+                <div id="callLogHistory">
+                    </div>
+            </aside>
+
+        </main>
+    </div>
+
+    <script src="directory.js"></script>
+</body>
+</html>

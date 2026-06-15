@@ -1,0 +1,168 @@
+[
+  {
+    "department": "EXECUTIVE",
+    "office": "GOVERNOR'S OFFICE",
+    "contact": [
+      { "name": "", "role": "Secretary Governor", "extension": "65019" },
+      { "name": "", "role": "Secretary Governor", "extension": "65002" },
+      { "name": "Onyiego Dominic", "role": "Personal Assistant", "extension": "65050" },
+      { "name": "Kenani Onchari", "role": "Economic Advisor", "extension": "65009" },
+      { "name": "John Nyamiobo", "role": "Political Advisor", "extension": "65010" },
+      { "name": "Ombasa", "role": "Director Admin", "extension": "65052" },
+      { "name": "Patrick chogo", "role": "Cabinet Affairs", "extension": "65143" }
+    ]
+  },
+  {
+    "department": "EXECUTIVE",
+    "office": "DEPUTYGOVERNOR'S OFFICE",
+    "contact": [
+      { "name": "Jackline Mogoba", "role": "Secretary Deputy Governor", "extension": "65004" },
+      { "name": "Phane Onyancha", "role": "PA/Protocol DG", "extension": "65051" }
+    ]
+  },
+  {
+    "department": "EXECUTIVE",
+    "office": "COUNTY SECRETARY'S OFFICE",
+    "contact": [
+      { "name": "Janet", "role": "Sec CS", "extension": "65006" },
+      { "name": "Patrick Lumumba", "role": "County Secretary", "extension": "65007" }
+    ]
+  },
+  {
+    "department": "EXECUTIVE",
+    "office": "CHIEF OF STAFF",
+    "contact": [
+      { "name": "Nancy Mogoi", "role": "Secretary Chief Of Staff", "extension": "65048" },
+      { "name": "Maseme Machuka", "role": "Dir Comm", "extension": "65095" }
+    ]
+  },
+  {
+    "department": "EXECUTIVE",
+    "office": "ICT",
+    "contact": [
+      { "name": "Victor Odoyo", "role": "Head of ICT", "extension": "65011" },
+      { "name": "Eric Nyasae", "role": "System Admin", "extension": "65008" },
+      { "name": "Sese/Oucho", "role": "ICT Treasurer", "extension": "65020" },
+      { "name": "Jefuneh/Onyatta", "role": "Networks and web", "extension": "65019" },
+      { "name": "Kegoro/Ogega", "role": "Inventory and H/W", "extension": "65099" }
+    ]
+  },
+  {
+    "department": "EXECUTIVE",
+    "office": "AGRICULTURE",
+    "contact": [
+      { "name": "Janet/Rael", "role": "Reception C.O Block", "extension": "65104" },
+      { "name": "", "role": "Chief Officer", "extension": "65105" },
+      { "name": "Joshua Omache", "role": "Administator", "extension": "65106" },
+      { "name": "Nyamumbo", "role": "Monitoring and Evaluation", "extension": "65107" },
+      { "name": "Soire", "role": "CDA", "extension": "65108" },
+      { "name": "Mr.Khisa", "role": "ASDSP", "extension": "65109" },
+      { "name": "Margaret", "role": "Procurement", "extension": "65110" },
+      { "name": "Damaris Musembi", "role": "ICT", "extension": "65111" },
+      { "name": "Yunia", "role": "Reception CEC Block", "extension": "65112" },
+      { "name": "Esman N Onsarigo", "role": "CEC", "extension": "65113" },
+      { "name": "Chris Momanyi", "role": "Accounts", "extension": "65114" },
+      { "name": "John katimbwa", "role": "PA to the CEC", "extension": "65115" }
+    ]
+  },
+  {
+    "department": "EXECUTIVE",
+    "office": "COMMUNICATION",
+    "contact": [
+      { "name": "Kenani/Peris", "role": "Communication Executive", "extension": "65091" },
+      { "name": "Maseme Machuka", "role": "Director Communication", "extension": "65095" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "FINANCE",
+    "contact": [
+      { "name": "John B Momanyi", "role": "CEC Finance", "extension": "65018" },
+      { "name": "Beatrice Ochoki", "role": "CO Finance", "extension": "65024" },
+      { "name": "Alice Nyamota", "role": "Sec CEC", "extension": "65017" },
+      { "name": "Edna Marita", "role": "Sec CFO", "extension": "65025" },
+      { "name": "Chacha Nyakebati", "role": "Dep .Dir Finance", "extension": "65026" },
+      { "name": "Daniel Njuguna", "role": "Dir Finance", "extension": "65036" },
+      { "name": "Dennis Abuga", "role": "Sec CO Finance", "extension": "65038" },
+      { "name": "Risper", "role": "Sec Omosa", "extension": "65069" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "ACCOUNTS",
+    "contact": [
+      { "name": "John Nyandanyi", "role": "Head of Accounts", "extension": "65013" },
+      { "name": "Lukio Obwoge", "role": "Dep Head Of Accounts", "extension": "65034" },
+      { "name": "Benerd Omosa", "role": "Administartor", "extension": "65037" },
+      { "name": "Risper/Amisi", "role": "IFMIS Pool", "extension": "65027" },
+      { "name": "Thomas Arori", "role": "Acc.Finance", "extension": "65088" },
+      { "name": "", "role": "Accounts Pool", "extension": "65047" },
+      { "name": "Cyrus/Ezekiel", "role": "IFMIS Fiance", "extension": "65039" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "PROCUREMENT",
+    "contact": [
+      { "name": "Purity", "role": "Sec Procurement", "extension": "65042" },
+      { "name": "Mayaka/Nancy", "role": "Secretariat", "extension": "65043" },
+      { "name": "Janet Nyangena", "role": "Dep.Head Of Proc", "extension": "65032" },
+      { "name": "Mageto/Joyce/Monica", "role": "Proc Pool", "extension": "65044" },
+      { "name": "Kitum Kimosop", "role": "Dep Dir Proc", "extension": "65041" },
+      { "name": "Elijah Kianga", "role": "Dep Dir Proc", "extension": "65030" },
+      { "name": "Siro", "role": "Proc Secretariat", "extension": "65040" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "LANDS AND URBAN DEVELOPMENT,KISII TOWN",
+    "contact": [
+      { "name": "", "role": "Chief Officer", "extension": "65116" },
+      { "name": "", "role": "Sec to CO", "extension": "65117" },
+      { "name": "Salman Metabo", "role": "ICT", "extension": "65118" },
+      { "name": "Samwel Nyakang'i", "role": "Dir .Town Admin", "extension": "65119" },
+      { "name": "Issa Obaga", "role": "Dir .LHPPUD Admin", "extension": "65120" },
+      { "name": "Jefferson Akunga", "role": "Dep Dir Admin", "extension": "65121" },
+      { "name": "Wesley Osongo", "role": "Dep Dir Admin", "extension": "65122" },
+      { "name": "Beverley Mung'alla", "role": "Customer Care", "extension": "65123" },
+      { "name": "", "role": "Admin Officer", "extension": "65124" },
+      { "name": "David Oyagi", "role": "Enforcement Officer", "extension": "65125" },
+      { "name": "Haron Oyaro", "role": "Engineer Urban", "extension": "65142" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "ADMINISTARTION",
+    "contact": [
+      { "name": "Dr Walter Okimbo", "role": "CEC Admin", "extension": "65064" },
+      { "name": "Geoffrey Mogire", "role": "Geoffrey Mogire", "extension": "65070" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "REVENUE",
+    "contact": [
+      { "name": "Timothy Kambuni", "role": "Director Revenue", "extension": "65046" },
+      { "name": "Vincent", "role": "Dep Director Revenue", "extension": "65055" },
+      { "name": "Mochama", "role": "Kisii Town Re.Officer", "extension": "65055" },
+      { "name": "", "role": "Revenue Huduma", "extension": "65057" },
+      { "name": "", "role": "Revenue Pool Treasury", "extension": "65057" },
+      { "name": "", "role": "Sec. Dir. Revenue", "extension": "65144" },
+      { "name": "", "role": "Revenue Receipting", "extension": "65139" }
+    ]
+  },
+  {
+    "department": "TREASURY",
+    "office": "ASSEMBLY",
+    "contact": [
+      { "name": "Hon. Kerosi Ondieki", "role": "Speaker", "extension": "65106" },
+      { "name": "Stella Ombira", "role": "Secretary Speaker", "extension": "65015" },
+      { "name": "James Nyaoga", "role": "Clerk", "extension": "65014" },
+      { "name": "Herald Asuma", "role": "Sec. Clerk", "extension": "65028" },
+      { "name": "JOseph Amenya", "role": "Director Finance", "extension": "65058" },
+      { "name": "", "role": "MCA Kisii Central", "extension": "65031" },
+      { "name": "George Omari", "role": "Ass. Clerks", "extension": "65039" },
+      { "name": "", "role": "Legal Assembly", "extension": "65056" }
+    ]
+  }
+]
